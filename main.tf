@@ -112,7 +112,7 @@ resource "aws_autoscaling_group" "main" {
   min_size                  = 1 # All the time, it should maintain atleast 1
   health_check_grace_period = 120 # 120sec, autoscaling will not do the health checks
   health_check_type         = "ELB"
-  desired_capacity          = 1 # Start with 2 instances
+  desired_capacity          = 2 # Start with 2 instances
   force_delete              = true
   
   launch_template {
